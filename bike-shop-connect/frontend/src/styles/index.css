@@ -1,0 +1,33 @@
+/* Bike Shop Connect - Índice de estilos
+ -------------------------------------------------------------------------------
+  Autor: Julio César Acacio Cunha
+  Manutenção: ---
+  Email para contato: julio.cunha@edu.senai.br
+ -------------------------------------------------------------------------------
+  Temporada 2026-2027
+  Equipe Mentes Do Futuro
+  Olimpiada Brasileira De Robotica
+  Modalidade Pratica Nivel 2
+ -------------------------------------------------------------------------------
+  Reúne os estilos globais em um único arquivo.
+  Esperado: Importar tokens, estilos globais e vidro na ordem certa.
+  Status: Escrito, aguardando teste (npm install e npm run dev).
+  Resultado: ---
+ -------------------------------------------------------------------------------
+  Dicionario de Versionamento
+  V. = Versão
+  0. = Primeira versão
+  0.0.X = Implementação no versionamento
+  -----------------------------------------------------------------------------
+  Historico de versionamento
+  _____________________________________________________________________________
+  Versão: 1.0.0
+  Data: 15/11/2026
+  Descrição:
+  Criação do índice.
+
+ */
+
+@import './tokens.css';
+@import './global.css';
+@import './glass.css';

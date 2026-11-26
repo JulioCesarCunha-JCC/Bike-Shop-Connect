@@ -1,0 +1,66 @@
+/* Bike Shop Connect - Estilos globais
+ -------------------------------------------------------------------------------
+  Autor: Julio César Acacio Cunha
+  Manutenção: ---
+  Email para contato: julio.cunha@edu.senai.br
+ -------------------------------------------------------------------------------
+  Temporada 2026-2027
+  Equipe Mentes Do Futuro
+  Olimpiada Brasileira De Robotica
+  Modalidade Pratica Nivel 2
+ -------------------------------------------------------------------------------
+  Reset, corpo da página e marca.
+  Esperado: Base visual comum a todas as páginas.
+  Status: Verificado com TypeScript e renderização de teste; falta validar com npm run dev.
+  Resultado: ---
+ -------------------------------------------------------------------------------
+  Dicionario de Versionamento
+  V. = Versão
+  0. = Primeira versão
+  0.0.X = Implementação no versionamento
+  -----------------------------------------------------------------------------
+  Historico de versionamento
+  _____________________________________________________________________________
+  Versão: 1.0.0
+  Data: 15/11/2026
+  Descrição:
+  Criação dos estilos globais, sem seletores genéricos de div, input ou button.
+
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+ }
+
+html,
+body,
+#root {
+  height: 100%;
+ }
+
+body {
+  margin: 0;
+  background: var(--color_night_blue);
+  color: var(--color_mist);
+  font-family: var(--font_body);
+ }
+
+a {
+  color: inherit;
+  text-decoration: none;
+ }
+
+:focus-visible {
+  outline: 3px solid var(--color_sun_yellow);
+  outline-offset: 3px;
+ }
+
+.brand_mark {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: conic-gradient(from 200deg, var(--color_trail_green), var(--color_sun_yellow), var(--color_sky_blue), var(--color_trail_green));
+ }

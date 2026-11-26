@@ -1,0 +1,101 @@
+/* Bike Shop Connect - Estilo da página de login
+ -------------------------------------------------------------------------------
+  Autor: Julio César Acacio Cunha
+  Manutenção: ---
+  Email para contato: julio.cunha@edu.senai.br
+ -------------------------------------------------------------------------------
+  Temporada 2026-2027
+  Equipe Mentes Do Futuro
+  Olimpiada Brasileira De Robotica
+  Modalidade Pratica Nivel 2
+ -------------------------------------------------------------------------------
+  Estilos da página de login, adaptados do style.css original.
+  Esperado: Cartão escuro centralizado, botão azul e fundo em gradiente.
+  Status: Verificado com TypeScript e renderização de teste; falta validar com npm run dev.
+  Resultado: ---
+ -------------------------------------------------------------------------------
+  Dicionario de Versionamento
+  V. = Versão
+  0. = Primeira versão
+  0.0.X = Implementação no versionamento
+  -----------------------------------------------------------------------------
+  Historico de versionamento
+  _____________________________________________________________________________
+  Versão: 1.0.0
+  Data: 15/11/2026
+  Descrição:
+  Criação do estilo, com seletores próprios no lugar de div, input e button globais.
+
+ */
+
+.login_page {
+  display: grid;
+  place-items: center;
+  min-height: 100%;
+  padding: 24px;
+  background-image: linear-gradient(70deg, var(--color_sky_blue_light), var(--color_sun_yellow));
+ }
+
+.login_card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: min(420px, 100%);
+  padding: 40px 32px;
+  border-radius: 15px;
+  background-color: rgba(6, 20, 47, 0.92);
+  color: #fff;
+ }
+
+.login_brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 800 18px var(--font_title);
+ }
+
+.login_title {
+  margin: 0;
+  font: 800 32px var(--font_title);
+  letter-spacing: -0.02em;
+ }
+
+.login_field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+ }
+
+.login_input {
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+ }
+
+.login_input:focus-visible {
+  outline: 3px solid var(--color_sun_yellow);
+ }
+
+.login_button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--color_sky_blue);
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+ }
+
+.login_button:hover {
+  background-color: var(--color_sky_blue_light);
+ }
+
+.login_message {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color_sun_yellow);
+ }

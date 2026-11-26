@@ -1,0 +1,43 @@
+/* Bike Shop Connect - Tokens de design
+ -------------------------------------------------------------------------------
+  Autor: Julio César Acacio Cunha
+  Manutenção: ---
+  Email para contato: julio.cunha@edu.senai.br
+ -------------------------------------------------------------------------------
+  Temporada 2026-2027
+  Equipe Mentes Do Futuro
+  Olimpiada Brasileira De Robotica
+  Modalidade Pratica Nivel 2
+ -------------------------------------------------------------------------------
+  Cores, vidro e fontes da identidade visual.
+  Esperado: Variáveis CSS usadas por todos os outros estilos.
+  Status: Escrito, aguardando teste (npm install e npm run dev).
+  Resultado: ---
+ -------------------------------------------------------------------------------
+  Dicionario de Versionamento
+  V. = Versão
+  0. = Primeira versão
+  0.0.X = Implementação no versionamento
+  -----------------------------------------------------------------------------
+  Historico de versionamento
+  _____________________________________________________________________________
+  Versão: 1.0.0
+  Data: 15/11/2026
+  Descrição:
+  Criação dos tokens a partir da identidade visual.
+
+ */
+
+:root {
+  --color_trail_green: #0E9F4B;
+  --color_sun_yellow: #FFD60A;
+  --color_sky_blue: #2563FF;
+  --color_sky_blue_light: #7FB0FF;
+  --color_night_blue: #06142F;
+  --color_mist: #F3F8F1;
+  --glass_background: rgba(255, 255, 255, 0.12);
+  --glass_border: rgba(255, 255, 255, 0.28);
+  --glass_blur: 18px;
+  --font_title: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font_body: 'Figtree', system-ui, sans-serif;
+ }

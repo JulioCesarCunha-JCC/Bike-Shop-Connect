@@ -1,0 +1,49 @@
+/* Bike Shop Connect - Estilo do botão de conta
+ -------------------------------------------------------------------------------
+  Autor: Julio César Acacio Cunha
+  Manutenção: ---
+  Email para contato: julio.cunha@edu.senai.br
+ -------------------------------------------------------------------------------
+  Temporada 2026-2027
+  Equipe Mentes Do Futuro
+  Olimpiada Brasileira De Robotica
+  Modalidade Pratica Nivel 2
+ -------------------------------------------------------------------------------
+  Estilos do botão de conta.
+  Esperado: Botão arredondado com avatar em gradiente azul.
+  Status: Verificado com TypeScript e renderização de teste; falta validar com npm run dev.
+  Resultado: ---
+ -------------------------------------------------------------------------------
+  Dicionario de Versionamento
+  V. = Versão
+  0. = Primeira versão
+  0.0.X = Implementação no versionamento
+  -----------------------------------------------------------------------------
+  Historico de versionamento
+  _____________________________________________________________________________
+  Versão: 1.0.0
+  Data: 15/11/2026
+  Descrição:
+  Criação do estilo.
+
+ */
+
+.account_button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 16px 6px 6px;
+  border-radius: 999px;
+  color: #fff;
+  font: 600 14px var(--font_body);
+ }
+
+.account_avatar {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(37, 99, 255, 0.95), rgba(110, 170, 255, 0.55));
+  border: 1px solid rgba(255, 255, 255, 0.4);
+ }

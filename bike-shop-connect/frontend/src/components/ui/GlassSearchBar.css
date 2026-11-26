@@ -1,0 +1,56 @@
+/* Bike Shop Connect - Estilo da barra de busca
+ -------------------------------------------------------------------------------
+  Autor: Julio César Acacio Cunha
+  Manutenção: ---
+  Email para contato: julio.cunha@edu.senai.br
+ -------------------------------------------------------------------------------
+  Temporada 2026-2027
+  Equipe Mentes Do Futuro
+  Olimpiada Brasileira De Robotica
+  Modalidade Pratica Nivel 2
+ -------------------------------------------------------------------------------
+  Estilos da barra de busca em vidro.
+  Esperado: Barra arredondada, translúcida e com foco visível.
+  Status: Escrito, aguardando teste (npm install e npm run dev).
+  Resultado: ---
+ -------------------------------------------------------------------------------
+  Dicionario de Versionamento
+  V. = Versão
+  0. = Primeira versão
+  0.0.X = Implementação no versionamento
+  -----------------------------------------------------------------------------
+  Historico de versionamento
+  _____________________________________________________________________________
+  Versão: 1.0.0
+  Data: 15/11/2026
+  Descrição:
+  Criação do estilo.
+
+ */
+
+.glass_search_bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(380px, 62vw);
+  padding: 12px 18px;
+  border-radius: 999px;
+  color: #fff;
+ }
+
+.glass_search_bar:focus-within {
+  outline: 3px solid var(--color_sun_yellow);
+  outline-offset: 3px;
+ }
+
+.glass_search_input {
+  all: unset;
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  color: #fff;
+ }
+
+.glass_search_input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+ }
